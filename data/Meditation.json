@@ -16757,5 +16757,15 @@
 		"timePeriod": "First Thing",
 		"lengthOfTime":47,
 		"comments": "7:30am"
+	},
+	{
+		"id":2676,
+		"sessionDate": 20261203,
+		"dateString": "2026-1203T00:00:00Z",
+		"dateString2": "2026-12-03",
+		"sessionNumber": 1,
+		"timePeriod": "First Thing",
+		"lengthOfTime":47,
+		"comments": ""
 	}
 ]
