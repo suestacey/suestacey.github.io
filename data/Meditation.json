@@ -16777,5 +16777,15 @@
 		"timePeriod": "First Thing",
 		"lengthOfTime":47,
 		"comments": ""
+	},
+	{
+		"id":2678,
+		"sessionDate": 20261205,
+		"dateString": "2026-1205T00:00:00Z",
+		"dateString2": "2026-12-05",
+		"sessionNumber": 1,
+		"timePeriod": "Before 2nd Sleep",
+		"lengthOfTime":47,
+		"comments": ""
 	}
 ]
