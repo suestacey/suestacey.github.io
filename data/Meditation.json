@@ -16797,5 +16797,15 @@
 		"timePeriod": "First Thing",
 		"lengthOfTime":47,
 		"comments": ""
+	},
+	{
+		"id":2680,
+		"sessionDate": 20261207,
+		"dateString": "2026-1207T00:00:00Z",
+		"dateString2": "2026-12-07",
+		"sessionNumber": 1,
+		"timePeriod": "First Thing",
+		"lengthOfTime":24,
+		"comments": "'and I have a fuck of alot of money and I'm not going anywhere soon.'"
 	}
 ]
