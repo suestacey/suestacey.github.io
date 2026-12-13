@@ -16857,5 +16857,15 @@
 		"timePeriod": "Middle of the Night",
 		"lengthOfTime":47,
 		"comments": ""
+	},
+	{
+		"id":2686,
+		"sessionDate": 20261213,
+		"dateString": "2026-1213T00:00:00Z",
+		"dateString2": "2026-12-13",
+		"sessionNumber": 1,
+		"timePeriod": "First Thing",
+		"lengthOfTime":47,
+		"comments": "3:43"
 	}
 ]
