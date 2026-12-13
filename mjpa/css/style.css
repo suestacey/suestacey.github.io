@@ -49,6 +49,20 @@ p.standard_bold_red_24  {
   font-size: 24px;
 }
 
+p.purple_highlight  {
+  color: #FF0000;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 36px;
+}
+
+p.standard_bold_red_48  {
+  color: #00FF00;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+}
+
 p.standard_normal_30 {
   color: #FF2020;
   font-weight: normal;
@@ -239,12 +253,7 @@ p.red_highlight {
   font-size: 28px;
 }
 
-p.purple_highlight {
-  color: rgb(102,51,103);
-  font-weight: bold;
-  font-family: Comic Sans MS, Comic Sans, sans-serif;
-  font-size: 30px;
-}
+
 
 body {
 	background-color: #E0E0E0;
