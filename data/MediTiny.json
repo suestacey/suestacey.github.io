@@ -10,17 +10,17 @@
 		"comments": ""
 	},
 {
-		"id": 2633,
+		"id": 2760,
 		"sessionDate": 20270427,
 		"dateString": "20270427T12:00:00Z",
 		"dateString2": "2027-04-27",
 		"sessionNumber": 1,
 		"timePeriod": "First Thing",
 		"lengthOfTime": 24,
-		"comments": "Getting ready for New York 2028"
+		"comments": "Getting ready for New York 2028 (best guess on id number )"
 	},
 	{
-		"id": 2634,
+		"id": 2761,
 		"sessionDate": 20270428,
 		"dateString": "20270428T12:00:00Z",
 		"dateString2": "2027-04-28",
@@ -30,7 +30,7 @@
 		"comments": "This data is properly structured. It can be moved from tiny to the actual file when you get home."
 	},
 	{
-		"id":2635,
+		"id":2762,
 		"sessionDate": 20270429,
 		"dateString": "20270429T12:00:00Z",
 		"dateString2": "2027-04-29",
@@ -40,30 +40,50 @@
 		"comments": "Take a snap of a particular date and make any needed corrections."
 	},
 	{
-		"id":2636,
+		"id":2763,
 		"sessionDate": 20270430,
 		"dateString": "20270430T12:00:00Z",
 		"dateString2": "2027-04-30",
 		"sessionNumber": 1,
 		"timePeriod": "Before 2nd Sleep",
 		"lengthOfTime":47,
-		"comments": "myID could be wrong if you meditated more than once between 10/23/26-10/30/26"
+		"comments": ""
 	},
 	{
-		"id":2637,
-		"sessionDate": 20261028,
-		"dateString": "2026-1028T00:00:00Z",
-		"dateString2": "2026-10-28",
+		"id":2764,
+		"sessionDate": 20270501,
+		"dateString": "20270501T12:00:00Z",
+		"dateString2": "2027-045-01"
 		"sessionNumber": 1,
 		"timePeriod": "Evening",
 		"lengthOfTime":69,
 		"comments": ""
 	},
 	{
-		"id":2638,
-		"sessionDate": 20261029,
-		"dateString": "2026-1029T00:00:00Z",
-		"dateString2": "2026-10-29",
+		"id":2765,
+		"sessionDate": 20270502,
+		"dateString": "20270502T12:00:00Z",
+		"dateString2": "2027-05-02"
+		"sessionNumber": 1,
+		"timePeriod": "Midnight",
+		"lengthOfTime":90,
+		"comments": ""
+	},
+	{
+		"id":2766,
+		"sessionDate": 20270503,
+		"dateString": "20270503T12:00:00Z",
+		"dateString2": "2027-05-03"
+		"sessionNumber": 1,
+		"timePeriod": "Midnight",
+		"lengthOfTime":90,
+		"comments": ""
+	},
+	{
+		"id":2767,
+		"sessionDate": 20270504,
+		"dateString": "20270504T12:00:00Z",
+		"dateString2": "2027-05-04"
 		"sessionNumber": 1,
 		"timePeriod": "Midnight",
 		"lengthOfTime":90,
