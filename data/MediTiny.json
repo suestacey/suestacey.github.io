@@ -25,7 +25,7 @@
 		"dateString": "20270428T12:00:00Z",
 		"dateString2": "2027-04-28",
 		"sessionNumber": 1,
-		"timePeriod": "First Thing",
+		"timePeriod": "Middle of the Night",
 		"lengthOfTime": 24,
 		"comments": "This data is properly structured. It can be moved from tiny to the actual file when you get home."
 	},
@@ -75,7 +75,7 @@
 		"dateString": "20270503T12:00:00Z",
 		"dateString2": "2027-05-03",
 		"sessionNumber": 1,
-		"timePeriod": "Midnight",
+		"timePeriod": "Afternoon",
 		"lengthOfTime":90,
 		"comments": ""
 	},
