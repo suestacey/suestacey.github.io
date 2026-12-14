@@ -16824,7 +16824,7 @@
 		"dateString": "2026-1209T00:00:00Z",
 		"dateString2": "2026-12-09",
 		"sessionNumber": 1,
-		"timePeriod": "First Thing",
+		"timePeriod": "Middle of the Night",
 		"lengthOfTime":47,
 		"comments": "3:20am"
 	},
@@ -16834,7 +16834,7 @@
 		"dateString": "2026-1210T00:00:00Z",
 		"dateString2": "2026-12-10",
 		"sessionNumber": 1,
-		"timePeriod": "First Thing",
+		"timePeriod": "Middle of the Night",
 		"lengthOfTime":47,
 		"comments": "3:35am"
 	},
@@ -16844,7 +16844,7 @@
 		"dateString": "2026-1211T00:00:00Z",
 		"dateString2": "2026-12-11",
 		"sessionNumber": 1,
-		"timePeriod": "First Thing",
+		"timePeriod": "Middle of the Night",
 		"lengthOfTime":47,
 		"comments": "searching for where the light comes in"
 	},
@@ -16867,5 +16867,15 @@
 		"timePeriod": "First Thing",
 		"lengthOfTime":47,
 		"comments": "3:43 (3:33 guess)"
+	},
+	{
+		"id":2687,
+		"sessionDate": 20261214,
+		"dateString": "2026-1214T00:00:00Z",
+		"dateString2": "2026-12-14",
+		"sessionNumber": 1,
+		"timePeriod": "First Thing",
+		"lengthOfTime":24,
+		"comments": "I definitely don't want to die"
 	}
 ]
