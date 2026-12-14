@@ -90,6 +90,36 @@
 		"comments": ""
 	},
 	{
+		"id":2768,
+		"sessionDate": 20270505,
+		"dateString": "20270505T12:00:00Z",
+		"dateString2": "2027-05-05",
+		"sessionNumber": 1,
+		"timePeriod": "BDNTime",
+		"lengthOfTime":47,
+		"comments": ""
+	},
+	{
+		"id":2769,
+		"sessionDate": 20270506,
+		"dateString": "20270506T12:00:00Z",
+		"dateString2": "2027-05-06",
+		"sessionNumber": 1,
+		"timePeriod": "Before Dawn",
+		"lengthOfTime":24,
+		"comments": ""
+	},
+	{
+		"id":2770,
+		"sessionDate": 20270507,
+		"dateString": "20270507T12:00:00Z",
+		"dateString2": "2027-05-07",
+		"sessionNumber": 1,
+		"timePeriod": "BDDTime",
+		"lengthOfTime":47,
+		"comments": ""
+	},
+	{
 		"id":8888,
 		"sessionDate": 20260130,
 		"dateString": "2026-0123000:00:00Z",
