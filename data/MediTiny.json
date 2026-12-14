@@ -135,7 +135,7 @@
 		"dateString": "2025-0312T00:00:00Z",
 		"dateString2": "2025-03-12",
 		"sessionNumber": 1,
-		"timePeriod": "BDNTime",
+		"timePeriod": "FTC Triple",
 		"lengthOfTime":47,
 		"comments": ""
 	},
@@ -145,7 +145,7 @@
 		"dateString": "2025-0316T00:00:00Z",
 		"dateString2": "2025-03-16",
 		"sessionNumber": 1,
-		"timePeriod": "First Thing",
+		"timePeriod": "Fourth Thing",
 		"lengthOfTime":24,
 		"comments": ""
 	},
@@ -165,7 +165,7 @@
 		"dateString": "2024-10-31T00:00:00Z",
 		"dateString2": "2024-10-31",
 		"sessionNumber": 1,
-		"timePeriod": "First Thing",
+		"timePeriod": "Afternoon90",
 		"lengthOfTime":47,
 		"comments": "what? no fucking pithy comment?!"
 	}
