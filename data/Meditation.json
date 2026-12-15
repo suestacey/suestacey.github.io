@@ -16877,5 +16877,15 @@
 		"timePeriod": "First Thing",
 		"lengthOfTime":24,
 		"comments": "I definitely don't want to die"
+	},
+	{
+		"id":2688,
+		"sessionDate": 20261215,
+		"dateString": "2026-1215T00:00:00Z",
+		"dateString2": "2026-12-15",
+		"sessionNumber": 1,
+		"timePeriod": "Midnight",
+		"lengthOfTime":30,
+		"comments": ""
 	}
 ]
