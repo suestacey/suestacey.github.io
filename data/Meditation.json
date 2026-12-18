@@ -16907,5 +16907,25 @@
 		"timePeriod": "First Thing",
 		"lengthOfTime":48,
 		"comments": "6:54am"
+	},
+	{
+		"id":2691,
+		"sessionDate": 20261217,
+		"dateString": "2026-1217T00:00:00Z",
+		"dateString2": "2026-12-17",
+		"sessionNumber": 2,
+		"timePeriod": "BDNTime",
+		"lengthOfTime":40,
+		"comments": ""
+	},
+	{
+		"id":2692,
+		"sessionDate": 20261218,
+		"dateString": "2026-1218T00:00:00Z",
+		"dateString2": "2026-12-18",
+		"sessionNumber": 1,
+		"timePeriod": "Midnight",
+		"lengthOfTime":24,
+		"comments": "with 2691"
 	}
 ]
