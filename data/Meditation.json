@@ -16957,5 +16957,25 @@
 		"timePeriod": "First Thing",
 		"lengthOfTime":47,
 		"comments": "7:27am"
+	},
+	{
+		"id":2696,
+		"sessionDate": 20261222,
+		"dateString": "2026-1222T00:00:00Z",
+		"dateString2": "2026-12-22",
+		"sessionNumber": 1,
+		"timePeriod": "First Thing",
+		"lengthOfTime":24,
+		"comments": "5:45am"
+	},
+	{
+		"id":2697,
+		"sessionDate": 20261222,
+		"dateString": "2026-1222T00:00:00Z",
+		"dateString2": "2026-12-22",
+		"sessionNumber": 2,
+		"timePeriod": "Second Thing",
+		"lengthOfTime":24,
+		"comments": "vape interruption"
 	}
 ]
