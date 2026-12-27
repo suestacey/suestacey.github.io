@@ -17017,5 +17017,25 @@
 		"timePeriod": "Morning",
 		"lengthOfTime":47,
 		"comments": ""
+	},
+	{
+		"id":2702,
+		"sessionDate": 20261226,
+		"dateString": "2026-1226T00:00:00Z",
+		"dateString2": "2026-12-26",
+		"sessionNumber": 2,
+		"timePeriod": "BDNTime",
+		"lengthOfTime":24,
+		"comments": ""
+	},
+	{
+		"id":2703,
+		"sessionDate": 20261227,
+		"dateString": "2026-1227T00:00:00Z",
+		"dateString2": "2026-12-27",
+		"sessionNumber": 1,
+		"timePeriod": "Before 2nd Sleep",
+		"lengthOfTime":24,
+		"comments": ""
 	}
 ]
