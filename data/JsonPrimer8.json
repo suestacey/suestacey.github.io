@@ -1,31 +1,43 @@
 [
 {
   "title": "Bluh",
-  "location": "The Mind",
+  "location": "Indonesia",
   "id": 0,
   	 "images": [
-		"purpleeyes",
-		"bucks",
 		"bam1",
-		"micaelaBigLug"
+		"bucks",
+		"purpleeyes",
+		"micaela"
+	],
+  	 "imageURL": [
+		"https://suestacey.github.io/imageGallery/img/bam1.png",
+		"https://suestacey.github.io/imageGallery/img/bucks120.png",
+		"https://suestacey.github.io/imageGallery/img/purpleeyes60.png",
+		"https://suestacey.github.io/imageGallery/img/micaela.png"
 	],
 	"imageName":[
-		"Purple Eyes",
-		"Bucks",
 		"1 Bam",
-		"MicaelaBigLug"
+		"Bucks",
+		"Purple Eyes",
+		"Micaela"
 	],
   "tags": "Group 1"
 },
 {
   "title": "Blah",
-  "location": "Space Station",
+  "location": "The Maldives",
   "id": 1,
   	 "images": [
 		"redeyes",
 		"deva",
 		"flowerag",
 		"flowerae"
+	],
+  	 "imageURL": [
+		"https://suestacey.github.io/imageGallery/img/redeyes60.png",
+		"https://suestacey.github.io/imageGallery/img/deva120.png",
+		"https://suestacey.github.io/imageGallery/img/flowerag.png",
+		"https://suestacey.github.io/imageGallery/img/flowerae.png"
 	],
 	"imageName":[
 		"Red Eyes",
@@ -37,17 +49,23 @@
 },
 {
   "title": "Bleh",
-  "location": "Little Cayman",
+  "location": "Saba",
   "id": 2,
   	 "images": [
-		"flowerr",
 		"greeneyes",
+		"flowerr",
 		"flowerttt",
 		"floweru2"
 	],
+  	 "imageURL": [
+		"https://suestacey.github.io/imageGallery/img/greeneyes60.png",
+		"https://suestacey.github.io/imageGallery/img/flowerr120.png",
+		"https://suestacey.github.io/imageGallery/img/flowerttt.png",
+		"https://suestacey.github.io/imageGallery/img/floweru2.png"
+	],
 	"imageName":[
-		"Trickster",
 		"Green Eyes",
+		"Trickster",
 		"Bacon",
 		"Sting"
 	],
@@ -55,13 +73,19 @@
 },
 {
   "title": "Blih",
-  "location": "Indonesia",
+  "location": "Little Cayman",
   "id": 3,
   	 "images": [
 		"blueeyes",
 		"smokies",
 		"bandits",
 		"ghosts"
+	],
+  	 "imageURL": [
+		"https://suestacey.github.io/imageGallery/img/blueeyes60.png",
+		"https://suestacey.github.io/imageGallery/img/smokies120.png",
+		"https://suestacey.github.io/imageGallery/img/bandits.png",
+		"https://suestacey.github.io/imageGallery/img/ghosts.png"
 	],
 	"imageName":[
 		"Blue Eyes",
