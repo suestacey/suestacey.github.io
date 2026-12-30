@@ -17067,5 +17067,15 @@
 		"timePeriod": "Middle of the Night",
 		"lengthOfTime":47,
 		"comments": ""
+	},
+	{
+		"id":2707,
+		"sessionDate": 20261230,
+		"dateString": "2026-1230T00:00:00Z",
+		"dateString2": "2026-12-30",
+		"sessionNumber": 1,
+		"timePeriod": "Before 2nd Sleep",
+		"lengthOfTime":47,
+		"comments": ""
 	}
 ]
